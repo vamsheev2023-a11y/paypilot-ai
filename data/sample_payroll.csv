@@ -1,0 +1,25 @@
+employee_id,employee_name,personnel_area,payroll_area,pay_period,wage_type,wage_type_description,previous_period_amount,current_period_amount,gross_pay,federal_tax,state_tax,social_security,medicare,benefit_deductions,other_deductions,net_pay,retro_flag,notes
+E1001,Ava Martinez,US01,U1,2026-11,1000,Base Salary,4200.00,4200.00,4200.00,630.00,210.00,260.40,60.90,250.00,0.00,2788.70,False,Normal biweekly salary
+E1002,Liam O'Connor,US01,U1,2026-11,1000,Base Salary,5000.00,5000.00,5000.00,1150.00,320.00,310.00,72.50,350.00,497.50,2300.00,False,Net pay decreased by $850.00 vs prior period ($3150.00 -> $2300.00) due to W-4 federal withholding increase (+$352.50) and new 401k/garnishment deduction (+$497.50)
+E1003,Sophia Chen,US02,U1,2026-11,1100,Overtime 1.5x,450.00,1450.00,4950.00,792.00,247.50,306.90,71.78,220.00,50.00,3261.82,False,Overtime hours increased significantly
+E1004,Noah Patel,US02,U1,2026-11,1000,Base Salary,3800.00,3800.00,3800.00,532.00,190.00,235.60,55.10,180.00,0.00,2607.30,False,Normal biweekly salary
+E1005,Emma Johnson,US03,U2,2026-11,1200,Shift Differential,300.00,300.00,3900.00,546.00,156.00,241.80,56.55,210.00,0.00,2689.65,False,Normal shift differential
+E1006,Mason Brooks,US01,U1,2026-11,1000,Base Salary,4600.00,5200.00,5200.00,832.00,260.00,322.40,75.40,260.00,0.00,3450.20,True,Retroactive pay increase from 2026-10 (/551 /552)
+E1007,Olivia Kim,US03,U2,2026-11,1000,Base Salary,4100.00,4100.00,4100.00,615.00,205.00,254.20,59.45,240.00,0.00,2726.35,False,Normal biweekly salary
+E1008,Ethan Davis,US02,U1,2026-11,2010,401k Pre-Tax,350.00,850.00,4800.00,672.00,240.00,297.60,69.60,850.00,0.00,2670.80,False,Employee increased 401k contribution mid-cycle
+E1009,Isabella Rossi,US01,U1,2026-11,1000,Base Salary,5500.00,5500.00,5500.00,935.00,275.00,341.00,79.75,300.00,0.00,3569.25,False,Normal biweekly salary
+E1010,Lucas Nguyen,US03,U2,2026-11,1300,Spot Bonus,0.00,2000.00,5900.00,1180.00,295.00,365.80,85.55,200.00,0.00,3773.65,False,One-time IT0015 spot bonus
+E1011,Mia Thompson,US02,U1,2026-11,1000,Base Salary,3600.00,3600.00,3600.00,504.00,180.00,223.20,52.20,190.00,0.00,2450.60,False,Normal biweekly salary
+E1012,James Wilson,US01,U1,2026-11,2200,Garnishment,0.00,420.00,4400.00,660.00,220.00,272.80,63.80,220.00,420.00,2543.40,False,New court-ordered garnishment IT0194
+E1013,Charlotte Lee,US02,U1,2026-11,1000,Base Salary,4700.00,4700.00,4700.00,752.00,235.00,291.40,68.15,250.00,0.00,3103.45,False,Normal biweekly salary
+E1014,Benjamin Clark,US03,U2,2026-11,1000,Base Salary,3950.00,3950.00,3950.00,553.00,197.50,244.90,57.28,210.00,0.00,2687.32,False,Normal biweekly salary
+E1015,Amelia Hall,US01,U1,2026-11,1000,Base Salary,4300.00,4300.00,4300.00,645.00,215.00,266.60,62.35,230.00,0.00,2881.05,False,Normal biweekly salary
+E1016,Henry Young,US02,U1,2026-11,1100,Overtime 1.5x,200.00,950.00,4550.00,728.00,227.50,282.10,65.98,210.00,0.00,3036.42,True,Retroactive overtime adjustment for prior period
+E1017,Harper Allen,US03,U2,2026-11,1000,Base Salary,4050.00,4050.00,4050.00,607.50,202.50,251.10,58.73,225.00,0.00,2705.17,False,Normal biweekly salary
+E1018,Alexander King,US01,U1,2026-11,2050,Medical PPO,280.00,560.00,4900.00,735.00,245.00,303.80,71.05,560.00,0.00,2985.15,False,Arrears recovery on medical benefit deduction
+E1019,Evelyn Wright,US02,U1,2026-11,1000,Base Salary,4400.00,4400.00,4400.00,660.00,220.00,272.80,63.80,240.00,0.00,2943.40,False,Normal biweekly salary
+E1020,Daniel Scott,US03,U2,2026-11,1000,Base Salary,3750.00,3750.00,3750.00,525.00,187.50,232.50,54.38,195.00,0.00,2555.62,False,Normal biweekly salary
+E1021,Abigail Green,US01,U1,2026-11,1000,Base Salary,5100.00,5100.00,5100.00,816.00,255.00,316.20,73.95,275.00,0.00,3363.85,False,Normal biweekly salary
+E1022,Matthew Adams,US02,U1,2026-11,1400,Commission,600.00,1800.00,5400.00,972.00,270.00,334.80,78.30,240.00,0.00,3494.90,False,Quarterly sales commission payout
+E1023,Emily Baker,US03,U2,2026-11,1000,Base Salary,4250.00,4250.00,4250.00,637.50,212.50,263.50,61.63,230.00,0.00,2844.87,True,Retroactive cost center transfer adjustment
+E1024,Sebastian Nelson,US01,U1,2026-11,1000,Base Salary,4650.00,4650.00,4650.00,744.00,232.50,288.30,67.43,250.00,0.00,3067.77,False,Normal biweekly salary

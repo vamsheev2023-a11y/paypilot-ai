@@ -1,0 +1,27 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+!.streamlit/secrets.toml.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Local databases, logs, and generated vector stores
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
